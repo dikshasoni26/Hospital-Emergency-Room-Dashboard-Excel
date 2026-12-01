@@ -24,5 +24,10 @@ The dashboard provides insights into patient admissions, waiting times, satisfac
 - Data Visualization
 - Dashboard Design
 
+## Dashboard Preview
+![Hospital Emergency Room Dashboard](Dashboard%20image.png)
+
+
+
 ## Project Objective
 To transform hospital emergency room data into meaningful insights that help monitor operational performance, understand patient trends, and support data-driven decision-making.
